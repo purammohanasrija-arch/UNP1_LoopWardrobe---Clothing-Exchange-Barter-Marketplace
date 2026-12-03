@@ -1,0 +1,6 @@
+{
+  "name": "LoopWardrobe - Clothing Exchange & Barter Marketplace",
+  "description": "Sustainable zero-cash clothing swap marketplace connecting people to exchange pre-loved fashion, calculate fair trade values, and reduce textile waste.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
